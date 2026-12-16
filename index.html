@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HAKO Coffee and Space — Kedai Kopi Nyaman di Pekalongan Utara</title>
+  <meta
+    name="description"
+    content="HAKO Coffee and Space di Ruko Duta Bahagia, Depan SMK Gatra Praja, Pekalongan Utara. Rating 4,8 (95 ulasan). Nikmati Dirty Latte, Lungo, area indoor & outdoor, Wi-Fi, harga Rp 25–50 rb."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="HAKO Coffee and Space Beranda">
+        <span class="brand-mark" aria-hidden="true">箱</span>
+        <span class="brand-text">
+          <strong>HAKO</strong>
+          <small>Coffee and Space</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#tentang">Suasana</a>
+        <a href="#menu">Menu</a>
+        <a href="#ulasan">Ulasan</a>
+        <a href="#lokasi">Lokasi</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          href="https://www.google.com/searchviewer/42?cvd=CLw_EicKJeICIjIgEhkiF9LX29IPEQoNL2cvMTFubnFkcDhuOBgBOgMI8A0%3D&g2lbs=ALtlIY1ZlKdHBd1OQphSESQSMTPuR8OQBe7IX8KSZV5wePncHxw8PWyNHYXFryA49dX5MnHeqE08&hl=id-ID&gl=id&fo_m=MfohQo559jFvMUOzJVpjPL1YMfZ3bInYwBDuMfaXTPp5KXh-&utm_source=tactile&gei=8y8ia4yqG-aV4-EPw8rF-Qw&ei=8y8ia4yqG-aV4-EPw8rF-Qw&fo_s=OA&opi=79508299&orderType=1&ebb=1&cs=0&foub=mcpp"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-sm"
+        >
+          Pesan Online
+        </a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#tentang">Suasana & Fasilitas</a>
+      <a href="#menu">Menu & Sorotan</a>
+      <a href="#ulasan">Ulasan Pengunjung</a>
+      <a href="#lokasi">Lokasi & Jam Buka</a>
+      <a href="#pesan-cepat" class="drawer-cta">Pesan / Hubungi via WA</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="dot" aria-hidden="true"></span>
+            <span>Buka · Tutup pukul 21.30 WIB</span>
+            <span class="divider">·</span>
+            <span>Pekalongan Utara</span>
+          </div>
+
+          <h1>
+            Ruang tenang untuk <em>kopi pilihan</em> &amp; waktu santai Anda.
+          </h1>
+
+          <p class="hero-lead">
+            Berlokasi strategis di depan SMK Gatra Praja, Ruko Duta Bahagia,
+            <strong>HAKO Coffee and Space</strong> menghadirkan beragam racikan
+            kopi favorit dengan pilihan duduk indoor maupun outdoor yang nyaman.
+          </p>
+
+          <div class="hero-ctas">
+            <a
+              href="https://www.google.com/searchviewer/42?cvd=CLw_EicKJeICIjIgEhkiF9LX29IPEQoNL2cvMTFubnFkcDhuOBgBOgMI8A0%3D&g2lbs=ALtlIY1ZlKdHBd1OQphSESQSMTPuR8OQBe7IX8KSZV5wePncHxw8PWyNHYXFryA49dX5MnHeqE08&hl=id-ID&gl=id&fo_m=MfohQo559jFvMUOzJVpjPL1YMfZ3bInYwBDuMfaXTPp5KXh-&utm_source=tactile&gei=8y8ia4yqG-aV4-EPw8rF-Qw&ei=8y8ia4yqG-aV4-EPw8rF-Qw&fo_s=OA&opi=79508299&orderType=1&ebb=1&cs=0&foub=mcpp"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              Pesan Online
+            </a>
+            <a href="#menu" class="btn btn-secondary">Lihat Menu</a>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=HAKO+Coffee+and+Space+Pekalongan+4MC7%2BFV"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost"
+            >
+              Petunjuk Rute ↗
+            </a>
+          </div>
+
+          <!-- Trust Metrics Strip -->
+          <div class="hero-metrics" aria-label="Ringkasan informasi kedai">
+            <div class="metric">
+              <div class="metric-value">
+                <span class="star" aria-hidden="true">★</span> 4,8
+              </div>
+              <div class="metric-label">95 Ulasan Google</div>
+            </div>
+            <div class="metric">
+              <div class="metric-value">Rp 25–50 rb</div>
+              <div class="metric-label">Kisaran per orang</div>
+            </div>
+            <div class="metric">
+              <div class="metric-value">Indoor &amp; Outdoor</div>
+              <div class="metric-label">Wi-Fi &amp; Ruang Nyaman</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="visual-frame">
+            <img
+              src="hero-dirty-latte.jpg"
+              alt="Segelas Dirty Latte di meja kayu hangat HAKO Coffee and Space"
+              width="720"
+              height="860"
+            />
+            <div class="floating-badge">
+              <span class="badge-tag">Sorotan Pengunjung</span>
+              <strong>Dirty Latte &amp; Lungo</strong>
+              <p>“Tempatnya bagus dan rekomen banget kopinya”</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Strip -->
+    <section class="services-band" aria-label="Layanan tersedia">
+      <div class="container services-grid">
+        <div class="service-item">
+          <span class="service-icon" aria-hidden="true">☕</span>
+          <div>
+            <h2>Makan di Tempat</h2>
+            <p>Area duduk indoor &amp; outdoor yang tenang untuk ngobrol atau me-time.</p>
+          </div>
+        </div>
+        <div class="service-item">
+          <span class="service-icon" aria-hidden="true">🚗</span>
+          <div>
+            <h2>Ambil di Tepi Jalan</h2>
+            <p>Praktis jemput pesanan di area Ruko Duta Bahagia tanpa perlu parkir lama.</p>
+          </div>
+        </div>
+        <div class="service-item">
+          <span class="service-icon" aria-hidden="true">🛵</span>
+          <div>
+            <h2>Pesan Antar &amp; Online</h2>
+            <p>Tersedia pemesanan online untuk nikmati kopi HAKO dari mana saja.</p>
+          </div>
+        </div>
+        <div class="service-item">
+          <span class="service-icon" aria-hidden="true">💳</span>
+          <div>
+            <h2>Harga Bersahabat</h2>
+            <p>Estimasi Rp 25.000–50.000 per orang berdasarkan laporan pengunjung.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Space Section -->
+    <section class="section" id="tentang">
+      <div class="container space-layout">
+        <div class="space-media">
+          <img
+            src="space-indoor-outdoor.jpg"
+            alt="Suasana area indoor dan outdoor HAKO Coffee and Space"
+            loading="lazy"
+          />
+          <div class="space-caption">
+            <span>Ruko Duta Bahagia · Kraton Lor</span>
+            <strong>Indoor Nyaman &amp; Outdoor Asri</strong>
+          </div>
+        </div>
+
+        <div class="space-content">
+          <span class="eyebrow">Tentang &amp; Suasana</span>
+          <h2>Tempat yang pas untuk <em>self-treatment</em> maupun ngobrol santai.</h2>
+          <p>
+            HAKO Coffee and Space dikenal oleh pengunjung sebagai kedai kopi dengan suasana yang cukup sepi, nyaman, dan tidak terburu-buru—cocok untuk Anda yang ingin bekerja dengan Wi-Fi, menikmati waktu sendiri, atau berbincang akrab bersama teman.
+          </p>
+
+          <ul class="facility-list">
+            <li>
+              <strong>Area Indoor &amp; Outdoor</strong>
+              <span>Pilih sudut tenang di dalam ruangan atau udara terbuka di area luar.</span>
+            </li>
+            <li>
+              <strong>Koneksi Wi-Fi Tersedia</strong>
+              <span>Mendukung aktivitas santai, tugas, maupun kerja remote ringan.</span>
+            </li>
+            <li>
+              <strong>Toilet Bersih</strong>
+              <span>Tersedia fasilitas kamar mandi/toilet yang terawat untuk kenyamanan tamu.</span>
+            </li>
+            <li>
+              <strong>Suasana Hangat &amp; Ramah</strong>
+              <span>Tak jarang ditemani kucing lucu yang sesekali mampir di area kafe.</span>
+            </li>
+          </ul>
+
+          <!-- Interactive Busy Hours Widget -->
+          <div class="busy-card" aria-labelledby="busyTitle">
+            <div class="busy-header">
+              <div>
+                <h3 id="busyTitle">Perkiraan Jam Kunjungan</h3>
+                <p id="busyDesc">Umumnya tidak terlalu ramai — nyaman di jam siang hingga malam.</p>
+              </div>
+              <span class="busy-badge">Data Harian</span>
+            </div>
+
+            <div class="busy-bars" role="group" aria-label="Grafik tingkat keramaian per jam">
+              <button type="button" class="bar-col" data-hour="06.00" data-note="Pagi hari sangat tenang (jam awal sebelum aktivitas siang).">
+                <span class="bar-fill" style="--h: 12%"></span>
+                <span class="bar-label">06</span>
+              </button>
+              <button type="button" class="bar-col" data-hour="09.00" data-note="Mulai kondusif untuk ngopi santai dan fokus kerja pagi.">
+                <span class="bar-fill" style="--h: 22%"></span>
+                <span class="bar-label">09</span>
+              </button>
+              <button type="button" class="bar-col" data-hour="12.00" data-note="Aktif siang hari, cocok untuk kopi siang dan rice bowl.">
+                <span class="bar-fill" style="--h: 48%"></span>
+                <span class="bar-label">12</span>
+              </button>
+              <button type="button" class="bar-col is-active" data-hour="15.00" data-note="Waktu favorit sore: suasana hangat, nyaman untuk self-treatment.">
+                <span class="bar-fill" style="--h: 64%"></span>
+                <span class="bar-label">15</span>
+              </button>
+              <button type="button" class="bar-col" data-hour="18.00" data-note="Suasana petang hingga malam tetap kondusif untuk ngobrol santai.">
+                <span class="bar-fill" style="--h: 72%"></span>
+                <span class="bar-label">18</span>
+              </button>
+              <button type="button" class="bar-col" data-hour="21.00" data-note="Menjelang tutup pukul 21.30 WIB, suasana kembali lengang.">
+                <span class="bar-fill" style="--h: 40%"></span>
+                <span class="bar-label">21</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu & Highlights Section -->
+    <section class="section section-tint" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Menu &amp; Sorotan</span>
+            <h2>Pilihan kopi beragam, harga masuk akal.</h2>
+            <p>
+              Mulai dari sajian espresso signature seperti <strong>Dirty Latte</strong> dan <strong>Lungo</strong> hingga menu pendamping berbasis nasi dengan kisaran Rp 25.000–50.000 per orang.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter kategori menu">
+            <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">Semua</button>
+            <button class="filter-btn" data-filter="kopi" role="tab" aria-selected="false">Kopi Pilihan</button>
+            <button class="filter-btn" data-filter="makanan" role="tab" aria-selected="false">Makanan &amp; Rice</button>
+          </div>
+        </div>
+
+        <div class="menu-showcase">
+          <div class="menu-feature-card">
+            <img
+              src="menu-lungo-rice.jpg"
+              alt="Lungo espresso dan hidangan rice bowl blackpepper di meja kayu"
+              loading="lazy"
+            />
+            <div class="feature-overlay">
+              <span class="tag">Paduan Favorit Pengunjung</span>
+              <h3>Lungo &amp; Menu Blackpepper Rice</h3>
+              <p>
+                Cocok dipesan saat makan siang atau sore hari. Untuk pemesanan 4 gelas atau lebih, disarankan menikmati suasana santai karena setiap racikan disiapkan dengan teliti.
+              </p>
+            </div>
+          </div>
+
+          <div class="menu-cards" id="menuGrid">
+            <article class="menu-card" data-category="kopi">
+              <div class="menu-card-top">
+                <span class="menu-badge highlight">Sorotan Terbaru</span>
+                <span class="menu-cat">Kopi</span>
+              </div>
+              <h3>Dirty Latte</h3>
+              <p>
+                Perpaduan espresso pekat yang dituangkan langsung di atas susu dingin creamy—menu yang paling banyak disorot pengunjung.
+              </p>
+              <div class="menu-meta">
+                <span>Kisaran Rp 25–50 rb</span>
+                <a href="#pesan-cepat" class="inline-link" data-prefill="Dirty Latte">Pesan →</a>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="kopi">
+              <div class="menu-card-top">
+                <span class="menu-badge highlight">Sorotan Terbaru</span>
+                <span class="menu-cat">Kopi</span>
+              </div>
+              <h3>Lungo</h3>
+              <p>
+                Ekstraksi espresso panjang dengan karakter rasa lebih lembut namun tetap kaya aroma, pas untuk dinikmati perlahan.
+              </p>
+              <div class="menu-meta">
+                <span>Kisaran Rp 25–50 rb</span>
+                <a href="#pesan-cepat" class="inline-link" data-prefill="Lungo">Pesan →</a>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="kopi">
+              <div class="menu-card-top">
+                <span class="menu-badge">Rekomen Ulasan</span>
+                <span class="menu-cat">Kopi</span>
+              </div>
+              <h3>Aneka Kopi Pilihan</h3>
+              <p>
+                Tersedia banyak varian kopi untuk berbagai preferensi—dari kopi susu ringan hingga sajian kopi klasik yang direkomendasikan tamu.
+              </p>
+              <div class="menu-meta">
+                <span>Tanya barista untuk varian hari ini</span>
+                <a href="#pesan-cepat" class="inline-link" data-prefill="Aneka Kopi Pilihan">Tanya Menu →</a>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="makanan">
+              <div class="menu-card-top">
+                <span class="menu-badge">Topik Ulasan</span>
+                <span class="menu-cat">Makanan</span>
+              </div>
+              <h3>Menu Rice &amp; Blackpepper</h3>
+              <p>
+                Sajian nasi hangat dengan bumbu blackpepper gurih—pilihan makanan praktis dengan porsi pas dan harga yang masuk akal.
+              </p>
+              <div class="menu-meta">
+                <span>Kisaran Rp 25–50 rb</span>
+                <a href="#pesan-cepat" class="inline-link" data-prefill="Menu Rice Blackpepper">Pesan →</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section" id="ulasan">
+      <div class="container">
+        <div class="reviews-header">
+          <div>
+            <span class="eyebrow">Ulasan Pengunjung</span>
+            <h2>Dipercaya 95+ penikmat kopi di Pekalongan.</h2>
+          </div>
+
+          <div class="rating-summary">
+            <div class="rating-big">4,8</div>
+            <div>
+              <div class="stars" aria-label="4,8 dari 5 bintang">★★★★★</div>
+              <p>Berdasarkan <strong>95 ulasan</strong> Google Maps</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Topic Highlights from Reviews -->
+        <div class="review-topics" aria-label="Kata kunci yang sering disebut">
+          <button type="button" class="topic-chip is-active" data-topic="all">Semua Topik</button>
+          <button type="button" class="topic-chip" data-topic="santai">santai &amp; self-treatment</button>
+          <button type="button" class="topic-chip" data-topic="kopi">pilihan kopi</button>
+          <button type="button" class="topic-chip" data-topic="space">indoor, outdoor &amp; wifi</button>
+          <button type="button" class="topic-chip" data-topic="makanan">rice &amp; blackpepper</button>
+        </div>
+
+        <div class="reviews-grid" id="reviewsGrid">
+          <article class="review-card" data-topics="santai">
+            <div class="review-top">
+              <div>
+                <strong>fatin</strong>
+                <small>Local Guide · 224 ulasan · 297 foto</small>
+              </div>
+              <span class="review-time">4 bulan lalu</span>
+            </div>
+            <div class="review-stars" aria-label="5 bintang">★★★★★</div>
+            <blockquote>
+              “Terimakasih untuk pengalaman baiknya di HAKO. Saya menikmati sekali waktu saya untuk self-treatment disini.”
+            </blockquote>
+          </article>
+
+          <article class="review-card" data-topics="kopi space">
+            <div class="review-top">
+              <div>
+                <strong>Uswatun Chasanah</strong>
+                <small>Local Guide · 189 ulasan · 258 foto</small>
+              </div>
+              <span class="review-time">3 bulan lalu</span>
+            </div>
+            <div class="review-stars" aria-label="5 bintang">★★★★★</div>
+            <blockquote>
+              “Banyak pilihan kopi.. Pilihan makanan agak dikit.. Tempatnya nyaman..ada indoor ada outdoor.. Ada kmr mandi..”
+            </blockquote>
+          </article>
+
+          <article class="review-card" data-topics="santai space makanan">
+            <div class="review-top">
+              <div>
+                <strong>Rexa Exel</strong>
+                <small>7 ulasan · 9 foto</small>
+              </div>
+              <span class="review-time">6 bulan lalu</span>
+            </div>
+            <div class="review-stars" aria-label="4 bintang">★★★★☆</div>
+            <blockquote>
+              “makanan standar aja, harga masuk akal. tempatnya cukup sepi jadi enak buat ngobrol sama temen, minus/plusnya ada kucing keluar masuk di kafe wkwk. ada toilet lumayan bersih tapi cuka 1 sepertinya. tempat duduk ada indoor dan outdoor, ada wifi juga”
+            </blockquote>
+          </article>
+        </div>
+
+        <div class="review-quotes-strip">
+          <p>“Tempatnya bagus dan rekomen banget kopinya”</p>
+          <span aria-hidden="true">·</span>
+          <p>“Tempat duduk ada indoor dan outdoor, ada wifi juga”</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location, Hours & Quick Order Section -->
+    <section class="section section-dark" id="lokasi">
+      <div class="container location-grid">
+        <div class="location-info">
+          <span class="eyebrow eyebrow-light">Kunjungi &amp; Pesan</span>
+          <h2>Temukan kami di Ruko Duta Bahagia, Pekalongan Utara.</h2>
+
+          <div class="info-cards">
+            <div class="info-block">
+              <h3>Alamat Lengkap</h3>
+              <p id="addressText">
+                Depan SMK Gatra Praja, Ruko Duta Bahagia, Jl. P. Kemerdekaan,
+                Kraton Lor, Kec. Pekalongan Utara, Kota Pekalongan, Jawa Tengah 51145
+              </p>
+              <div class="info-actions">
+                <button type="button" class="btn-outline-light" id="copyAddressBtn">
+                  Salin Alamat
+                </button>
+                <span class="plus-code">Plus Code: <code>4MC7+FV</code></span>
+              </div>
+            </div>
+
+            <div class="info-split">
+              <div class="info-block">
+                <h3>Jam Operasional</h3>
+                <p><strong>Buka · Tutup pukul 21.30 WIB</strong></p>
+                <small>Aktif siang hingga malam, ideal untuk kunjungan santai.</small>
+              </div>
+
+              <div class="info-block">
+                <h3>Telepon / WhatsApp</h3>
+                <p>
+                  <a href="tel:+6285640554303" class="phone-link">0856-4055-4303</a>
+                </p>
+                <small>Klik untuk menelepon atau kirim pesan WhatsApp.</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Map Card -->
+          <div class="map-card">
+            <iframe
+              title="Peta Lokasi HAKO Coffee and Space Pekalongan"
+              src="https://www.google.com/maps?q=HAKO+Coffee+and+Space+Kraton+Lor+Pekalongan&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+            <div class="map-footer">
+              <span>Patokan: Depan SMK Gatra Praja, Ruko Duta Bahagia</span>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=HAKO+Coffee+and+Space+Pekalongan+4MC7%2BFV"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Buka di Google Maps ↗
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Order / WhatsApp Reservation Form -->
+        <div class="order-panel" id="pesan-cepat">
+          <h3>Pesan Cepat / Reservasi Meja</h3>
+          <p>
+            Ingin ambil di tepi jalan, pesan antar, atau memastikan ketersediaan tempat indoor/outdoor? Kirim pesan langsung ke WhatsApp HAKO.
+          </p>
+
+          <form id="waOrderForm" class="order-form">
+            <label>
+              Nama Anda
+              <input
+                type="text"
+                name="customerName"
+                id="customerName"
+                placeholder="Contoh: Raka"
+                required
+              />
+            </label>
+
+            <label>
+              Jenis Layanan
+              <select name="serviceType" id="serviceType">
+                <option value="Makan di tempat (Indoor)">Makan di tempat (Indoor)</option>
+                <option value="Makan di tempat (Outdoor)">Makan di tempat (Outdoor)</option>
+                <option value="Ambil di tepi jalan">Ambil di tepi jalan</option>
+                <option value="Pesan antar">Pesan antar</option>
+              </select>
+            </label>
+
+            <label>
+              Pesanan / Catatan
+              <textarea
+                name="orderNotes"
+                id="orderNotes"
+                rows="4"
+                placeholder="Contoh: 1 Dirty Latte, 1 Lungo, atau tanya menu rice blackpepper hari ini."
+                required
+              ></textarea>
+            </label>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Kirim ke WhatsApp (0856-4055-4303)
+            </button>
+
+            <a
+              href="https://www.google.com/searchviewer/42?cvd=CLw_EicKJeICIjIgEhkiF9LX29IPEQoNL2cvMTFubnFkcDhuOBgBOgMI8A0%3D&g2lbs=ALtlIY1ZlKdHBd1OQphSESQSMTPuR8OQBe7IX8KSZV5wePncHxw8PWyNHYXFryA49dX5MnHeqE08&hl=id-ID&gl=id&fo_m=MfohQo559jFvMUOzJVpjPL1YMfZ3bInYwBDuMfaXTPp5KXh-&utm_source=tactile&gei=8y8ia4yqG-aV4-EPw8rF-Qw&ei=8y8ia4yqG-aV4-EPw8rF-Qw&fo_s=OA&opi=79508299&orderType=1&ebb=1&cs=0&foub=mcpp"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary btn-full"
+            >
+              Atau Pesan Online via Google
+            </a>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>HAKO Coffee and Space</strong>
+        <p>Ruko Duta Bahagia, Jl. P. Kemerdekaan, Kraton Lor, Pekalongan Utara</p>
+      </div>
+      <div class="footer-links">
+        <a href="#tentang">Suasana</a>
+        <a href="#menu">Menu</a>
+        <a href="#ulasan">Ulasan</a>
+        <a href="tel:+6285640554303">0856-4055-4303</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
